@@ -260,3 +260,17 @@ The three existing checks in the `Scaling` category are confirmed as:
 All three test whether methods fall outside the control-defined band. None tests which control
 defines the top of the band. The proposed check in Output 2 belongs in `check_metric_scaling` in
 this file, alongside these three.
+
+**2026-12-05. Coding feasibility confirmed.**
+
+The frozen corpus is 258 files, 22 MB, listed with byte sizes in
+`data/frozen/MANIFEST.json`. It yields **57 distinct control methods across 14 tasks**, which is
+the full coding workload. Every one of the 57 has both a non-empty `summary` and a non-empty
+`description`, so no control has to be coded from its name alone.
+
+Because 57 is small, the second coder codes **all 57** rather than the sample of at least 40 the
+protocol specifies. This strengthens the design and is recorded here as a deviation in the
+conservative direction.
+
+`data/coding/controls_to_code.csv` is committed before any coding is entered, so the sheet's
+contents at generation time are fixed in history.

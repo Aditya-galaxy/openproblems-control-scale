@@ -1,0 +1,1295 @@
+{
+  "results_commit": "dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5",
+  "files": [
+    {
+      "path": "batch_integration/v1.0.0-embed/dataset_info.json",
+      "local": "batch_integration__v1.0.0-embed__dataset_info.json",
+      "bytes": 2349
+    },
+    {
+      "path": "batch_integration/v1.0.0-embed/method_info.json",
+      "local": "batch_integration__v1.0.0-embed__method_info.json",
+      "bytes": 27869
+    },
+    {
+      "path": "batch_integration/v1.0.0-embed/metric_info.json",
+      "local": "batch_integration__v1.0.0-embed__metric_info.json",
+      "bytes": 14695
+    },
+    {
+      "path": "batch_integration/v1.0.0-embed/quality_control.json",
+      "local": "batch_integration__v1.0.0-embed__quality_control.json",
+      "bytes": 365840
+    },
+    {
+      "path": "batch_integration/v1.0.0-embed/results.json",
+      "local": "batch_integration__v1.0.0-embed__results.json",
+      "bytes": 116633
+    },
+    {
+      "path": "batch_integration/v1.0.0-embed/task_info.json",
+      "local": "batch_integration__v1.0.0-embed__task_info.json",
+      "bytes": 3274
+    },
+    {
+      "path": "batch_integration/v1.0.0-feature/dataset_info.json",
+      "local": "batch_integration__v1.0.0-feature__dataset_info.json",
+      "bytes": 2349
+    },
+    {
+      "path": "batch_integration/v1.0.0-feature/method_info.json",
+      "local": "batch_integration__v1.0.0-feature__method_info.json",
+      "bytes": 18681
+    },
+    {
+      "path": "batch_integration/v1.0.0-feature/metric_info.json",
+      "local": "batch_integration__v1.0.0-feature__metric_info.json",
+      "bytes": 16089
+    },
+    {
+      "path": "batch_integration/v1.0.0-feature/quality_control.json",
+      "local": "batch_integration__v1.0.0-feature__quality_control.json",
+      "bytes": 238948
+    },
+    {
+      "path": "batch_integration/v1.0.0-feature/results.json",
+      "local": "batch_integration__v1.0.0-feature__results.json",
+      "bytes": 76084
+    },
+    {
+      "path": "batch_integration/v1.0.0-feature/task_info.json",
+      "local": "batch_integration__v1.0.0-feature__task_info.json",
+      "bytes": 3130
+    },
+    {
+      "path": "batch_integration/v1.0.0-graph/dataset_info.json",
+      "local": "batch_integration__v1.0.0-graph__dataset_info.json",
+      "bytes": 2349
+    },
+    {
+      "path": "batch_integration/v1.0.0-graph/method_info.json",
+      "local": "batch_integration__v1.0.0-graph__method_info.json",
+      "bytes": 29480
+    },
+    {
+      "path": "batch_integration/v1.0.0-graph/metric_info.json",
+      "local": "batch_integration__v1.0.0-graph__metric_info.json",
+      "bytes": 5838
+    },
+    {
+      "path": "batch_integration/v1.0.0-graph/quality_control.json",
+      "local": "batch_integration__v1.0.0-graph__quality_control.json",
+      "bytes": 187970
+    },
+    {
+      "path": "batch_integration/v1.0.0-graph/results.json",
+      "local": "batch_integration__v1.0.0-graph__results.json",
+      "bytes": 94578
+    },
+    {
+      "path": "batch_integration/v1.0.0-graph/task_info.json",
+      "local": "batch_integration__v1.0.0-graph__task_info.json",
+      "bytes": 3271
+    },
+    {
+      "path": "batch_integration/v2.0.0/dataset_info.json",
+      "local": "batch_integration__v2.0.0__dataset_info.json",
+      "bytes": 10531
+    },
+    {
+      "path": "batch_integration/v2.0.0/method_info.json",
+      "local": "batch_integration__v2.0.0__method_info.json",
+      "bytes": 28716
+    },
+    {
+      "path": "batch_integration/v2.0.0/metric_info.json",
+      "local": "batch_integration__v2.0.0__metric_info.json",
+      "bytes": 19776
+    },
+    {
+      "path": "batch_integration/v2.0.0/quality_control.json",
+      "local": "batch_integration__v2.0.0__quality_control.json",
+      "bytes": 280026
+    },
+    {
+      "path": "batch_integration/v2.0.0/results.json",
+      "local": "batch_integration__v2.0.0__results.json",
+      "bytes": 128158
+    },
+    {
+      "path": "batch_integration/v2.0.0/task_info.json",
+      "local": "batch_integration__v2.0.0__task_info.json",
+      "bytes": 4198
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc1/dataset_info.json",
+      "local": "batch_integration__v2.1.0-rc1__dataset_info.json",
+      "bytes": 10770
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc1/method_info.json",
+      "local": "batch_integration__v2.1.0-rc1__method_info.json",
+      "bytes": 40034
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc1/metric_info.json",
+      "local": "batch_integration__v2.1.0-rc1__metric_info.json",
+      "bytes": 24330
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc1/quality_control.json",
+      "local": "batch_integration__v2.1.0-rc1__quality_control.json",
+      "bytes": 451705
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc1/results.json",
+      "local": "batch_integration__v2.1.0-rc1__results.json",
+      "bytes": 717505
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc1/task_info.json",
+      "local": "batch_integration__v2.1.0-rc1__task_info.json",
+      "bytes": 4213
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc2/dataset_info.json",
+      "local": "batch_integration__v2.1.0-rc2__dataset_info.json",
+      "bytes": 10770
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc2/method_info.json",
+      "local": "batch_integration__v2.1.0-rc2__method_info.json",
+      "bytes": 38577
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc2/metric_info.json",
+      "local": "batch_integration__v2.1.0-rc2__metric_info.json",
+      "bytes": 25794
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc2/quality_control.json",
+      "local": "batch_integration__v2.1.0-rc2__quality_control.json",
+      "bytes": 412058
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc2/results.json",
+      "local": "batch_integration__v2.1.0-rc2__results.json",
+      "bytes": 677939
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc2/task_info.json",
+      "local": "batch_integration__v2.1.0-rc2__task_info.json",
+      "bytes": 4033
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc3/dataset_info.json",
+      "local": "batch_integration__v2.1.0-rc3__dataset_info.json",
+      "bytes": 10770
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc3/method_info.json",
+      "local": "batch_integration__v2.1.0-rc3__method_info.json",
+      "bytes": 53652
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc3/metric_info.json",
+      "local": "batch_integration__v2.1.0-rc3__metric_info.json",
+      "bytes": 32872
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc3/quality_control.json",
+      "local": "batch_integration__v2.1.0-rc3__quality_control.json",
+      "bytes": 600643
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc3/results.json",
+      "local": "batch_integration__v2.1.0-rc3__results.json",
+      "bytes": 885857
+    },
+    {
+      "path": "batch_integration/v2.1.0-rc3/task_info.json",
+      "local": "batch_integration__v2.1.0-rc3__task_info.json",
+      "bytes": 5483
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-ligand_target/dataset_info.json",
+      "local": "cell_cell_communication__v1.0.0-ligand_target__dataset_info.json",
+      "bytes": 1078
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-ligand_target/method_info.json",
+      "local": "cell_cell_communication__v1.0.0-ligand_target__method_info.json",
+      "bytes": 16369
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-ligand_target/metric_info.json",
+      "local": "cell_cell_communication__v1.0.0-ligand_target__metric_info.json",
+      "bytes": 2686
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-ligand_target/quality_control.json",
+      "local": "cell_cell_communication__v1.0.0-ligand_target__quality_control.json",
+      "bytes": 43075
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-ligand_target/results.json",
+      "local": "cell_cell_communication__v1.0.0-ligand_target__results.json",
+      "bytes": 9388
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-ligand_target/task_info.json",
+      "local": "cell_cell_communication__v1.0.0-ligand_target__task_info.json",
+      "bytes": 3145
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-source_target/dataset_info.json",
+      "local": "cell_cell_communication__v1.0.0-source_target__dataset_info.json",
+      "bytes": 1004
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-source_target/method_info.json",
+      "local": "cell_cell_communication__v1.0.0-source_target__method_info.json",
+      "bytes": 16369
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-source_target/metric_info.json",
+      "local": "cell_cell_communication__v1.0.0-source_target__metric_info.json",
+      "bytes": 2686
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-source_target/quality_control.json",
+      "local": "cell_cell_communication__v1.0.0-source_target__quality_control.json",
+      "bytes": 42265
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-source_target/results.json",
+      "local": "cell_cell_communication__v1.0.0-source_target__results.json",
+      "bytes": 9517
+    },
+    {
+      "path": "cell_cell_communication/v1.0.0-source_target/task_info.json",
+      "local": "cell_cell_communication__v1.0.0-source_target__task_info.json",
+      "bytes": 3121
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc1/dataset_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc1__dataset_info.json",
+      "bytes": 3688
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc1/method_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc1__method_info.json",
+      "bytes": 44739
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc1/metric_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc1__metric_info.json",
+      "bytes": 15806
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc1/quality_control.json",
+      "local": "cyto_batch_integration__v0.0.1-rc1__quality_control.json",
+      "bytes": 210274
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc1/results.json",
+      "local": "cyto_batch_integration__v0.0.1-rc1__results.json",
+      "bytes": 193713
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc1/task_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc1__task_info.json",
+      "bytes": 2413
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc2/dataset_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc2__dataset_info.json",
+      "bytes": 2917
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc2/method_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc2__method_info.json",
+      "bytes": 41750
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc2/metric_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc2__metric_info.json",
+      "bytes": 19840
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc2/quality_control.json",
+      "local": "cyto_batch_integration__v0.0.1-rc2__quality_control.json",
+      "bytes": 270900
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc2/results.json",
+      "local": "cyto_batch_integration__v0.0.1-rc2__results.json",
+      "bytes": 149644
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc2/task_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc2__task_info.json",
+      "bytes": 2317
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc3/dataset_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc3__dataset_info.json",
+      "bytes": 3958
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc3/method_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc3__method_info.json",
+      "bytes": 39394
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc3/metric_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc3__metric_info.json",
+      "bytes": 19840
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc3/quality_control.json",
+      "local": "cyto_batch_integration__v0.0.1-rc3__quality_control.json",
+      "bytes": 261828
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc3/results.json",
+      "local": "cyto_batch_integration__v0.0.1-rc3__results.json",
+      "bytes": 209294
+    },
+    {
+      "path": "cyto_batch_integration/v0.0.1-rc3/task_info.json",
+      "local": "cyto_batch_integration__v0.0.1-rc3__task_info.json",
+      "bytes": 2317
+    },
+    {
+      "path": "denoising/v1.0.0/dataset_info.json",
+      "local": "denoising__v1.0.0__dataset_info.json",
+      "bytes": 2665
+    },
+    {
+      "path": "denoising/v1.0.0/method_info.json",
+      "local": "denoising__v1.0.0__method_info.json",
+      "bytes": 14676
+    },
+    {
+      "path": "denoising/v1.0.0/metric_info.json",
+      "local": "denoising__v1.0.0__metric_info.json",
+      "bytes": 2370
+    },
+    {
+      "path": "denoising/v1.0.0/quality_control.json",
+      "local": "denoising__v1.0.0__quality_control.json",
+      "bytes": 30894
+    },
+    {
+      "path": "denoising/v1.0.0/results.json",
+      "local": "denoising__v1.0.0__results.json",
+      "bytes": 22979
+    },
+    {
+      "path": "denoising/v1.0.0/task_info.json",
+      "local": "denoising__v1.0.0__task_info.json",
+      "bytes": 3597
+    },
+    {
+      "path": "denoising/v1.1.0-rc1/dataset_info.json",
+      "local": "denoising__v1.1.0-rc1__dataset_info.json",
+      "bytes": 19614
+    },
+    {
+      "path": "denoising/v1.1.0-rc1/method_info.json",
+      "local": "denoising__v1.1.0-rc1__method_info.json",
+      "bytes": 13006
+    },
+    {
+      "path": "denoising/v1.1.0-rc1/metric_info.json",
+      "local": "denoising__v1.1.0-rc1__metric_info.json",
+      "bytes": 2001
+    },
+    {
+      "path": "denoising/v1.1.0-rc1/quality_control.json",
+      "local": "denoising__v1.1.0-rc1__quality_control.json",
+      "bytes": 52710
+    },
+    {
+      "path": "denoising/v1.1.0-rc1/results.json",
+      "local": "denoising__v1.1.0-rc1__results.json",
+      "bytes": 144201
+    },
+    {
+      "path": "denoising/v1.1.0-rc1/task_info.json",
+      "local": "denoising__v1.1.0-rc1__task_info.json",
+      "bytes": 2802
+    },
+    {
+      "path": "dimensionality_reduction/v1.0.0/dataset_info.json",
+      "local": "dimensionality_reduction__v1.0.0__dataset_info.json",
+      "bytes": 3594
+    },
+    {
+      "path": "dimensionality_reduction/v1.0.0/method_info.json",
+      "local": "dimensionality_reduction__v1.0.0__method_info.json",
+      "bytes": 25478
+    },
+    {
+      "path": "dimensionality_reduction/v1.0.0/metric_info.json",
+      "local": "dimensionality_reduction__v1.0.0__metric_info.json",
+      "bytes": 11230
+    },
+    {
+      "path": "dimensionality_reduction/v1.0.0/quality_control.json",
+      "local": "dimensionality_reduction__v1.0.0__quality_control.json",
+      "bytes": 253408
+    },
+    {
+      "path": "dimensionality_reduction/v1.0.0/results.json",
+      "local": "dimensionality_reduction__v1.0.0__results.json",
+      "bytes": 97704
+    },
+    {
+      "path": "dimensionality_reduction/v1.0.0/task_info.json",
+      "local": "dimensionality_reduction__v1.0.0__task_info.json",
+      "bytes": 4009
+    },
+    {
+      "path": "foundation_models/v0.1.0/dataset_info.json",
+      "local": "foundation_models__v0.1.0__dataset_info.json",
+      "bytes": 8002
+    },
+    {
+      "path": "foundation_models/v0.1.0/method_info.json",
+      "local": "foundation_models__v0.1.0__method_info.json",
+      "bytes": 7430
+    },
+    {
+      "path": "foundation_models/v0.1.0/metric_info.json",
+      "local": "foundation_models__v0.1.0__metric_info.json",
+      "bytes": 4430
+    },
+    {
+      "path": "foundation_models/v0.1.0/quality_control.json",
+      "local": "foundation_models__v0.1.0__quality_control.json",
+      "bytes": 3
+    },
+    {
+      "path": "foundation_models/v0.1.0/results.json",
+      "local": "foundation_models__v0.1.0__results.json",
+      "bytes": 23618
+    },
+    {
+      "path": "foundation_models/v0.1.0/task_info.json",
+      "local": "foundation_models__v0.1.0__task_info.json",
+      "bytes": 1970
+    },
+    {
+      "path": "ist_preprocessing/v0.1.0-dev/dataset_info.json",
+      "local": "ist_preprocessing__v0.1.0-dev__dataset_info.json",
+      "bytes": 21973
+    },
+    {
+      "path": "ist_preprocessing/v0.1.0-dev/method_info.json",
+      "local": "ist_preprocessing__v0.1.0-dev__method_info.json",
+      "bytes": 9184
+    },
+    {
+      "path": "ist_preprocessing/v0.1.0-dev/metric_info.json",
+      "local": "ist_preprocessing__v0.1.0-dev__metric_info.json",
+      "bytes": 15039
+    },
+    {
+      "path": "ist_preprocessing/v0.1.0-dev/quality_control.json",
+      "local": "ist_preprocessing__v0.1.0-dev__quality_control.json",
+      "bytes": 193577
+    },
+    {
+      "path": "ist_preprocessing/v0.1.0-dev/results.json",
+      "local": "ist_preprocessing__v0.1.0-dev__results.json",
+      "bytes": 1795352
+    },
+    {
+      "path": "ist_preprocessing/v0.1.0-dev/task_info.json",
+      "local": "ist_preprocessing__v0.1.0-dev__task_info.json",
+      "bytes": 2057
+    },
+    {
+      "path": "label_projection/v1.0.0/dataset_info.json",
+      "local": "label_projection__v1.0.0__dataset_info.json",
+      "bytes": 8384
+    },
+    {
+      "path": "label_projection/v1.0.0/method_info.json",
+      "local": "label_projection__v1.0.0__method_info.json",
+      "bytes": 21014
+    },
+    {
+      "path": "label_projection/v1.0.0/metric_info.json",
+      "local": "label_projection__v1.0.0__metric_info.json",
+      "bytes": 3617
+    },
+    {
+      "path": "label_projection/v1.0.0/quality_control.json",
+      "local": "label_projection__v1.0.0__quality_control.json",
+      "bytes": 57463
+    },
+    {
+      "path": "label_projection/v1.0.0/results.json",
+      "local": "label_projection__v1.0.0__results.json",
+      "bytes": 82573
+    },
+    {
+      "path": "label_projection/v1.0.0/task_info.json",
+      "local": "label_projection__v1.0.0__task_info.json",
+      "bytes": 2682
+    },
+    {
+      "path": "label_projection/v2.0.0/dataset_info.json",
+      "local": "label_projection__v2.0.0__dataset_info.json",
+      "bytes": 10551
+    },
+    {
+      "path": "label_projection/v2.0.0/method_info.json",
+      "local": "label_projection__v2.0.0__method_info.json",
+      "bytes": 22970
+    },
+    {
+      "path": "label_projection/v2.0.0/metric_info.json",
+      "local": "label_projection__v2.0.0__metric_info.json",
+      "bytes": 3316
+    },
+    {
+      "path": "label_projection/v2.0.0/quality_control.json",
+      "local": "label_projection__v2.0.0__quality_control.json",
+      "bytes": 74522
+    },
+    {
+      "path": "label_projection/v2.0.0/results.json",
+      "local": "label_projection__v2.0.0__results.json",
+      "bytes": 70016
+    },
+    {
+      "path": "label_projection/v2.0.0/task_info.json",
+      "local": "label_projection__v2.0.0__task_info.json",
+      "bytes": 2637
+    },
+    {
+      "path": "label_projection/v2.1.0-rc1/dataset_info.json",
+      "local": "label_projection__v2.1.0-rc1__dataset_info.json",
+      "bytes": 10762
+    },
+    {
+      "path": "label_projection/v2.1.0-rc1/method_info.json",
+      "local": "label_projection__v2.1.0-rc1__method_info.json",
+      "bytes": 30907
+    },
+    {
+      "path": "label_projection/v2.1.0-rc1/metric_info.json",
+      "local": "label_projection__v2.1.0-rc1__metric_info.json",
+      "bytes": 3865
+    },
+    {
+      "path": "label_projection/v2.1.0-rc1/quality_control.json",
+      "local": "label_projection__v2.1.0-rc1__quality_control.json",
+      "bytes": 99691
+    },
+    {
+      "path": "label_projection/v2.1.0-rc1/results.json",
+      "local": "label_projection__v2.1.0-rc1__results.json",
+      "bytes": 127500
+    },
+    {
+      "path": "label_projection/v2.1.0-rc1/task_info.json",
+      "local": "label_projection__v2.1.0-rc1__task_info.json",
+      "bytes": 3136
+    },
+    {
+      "path": "label_projection/v2.1.0-rc2/dataset_info.json",
+      "local": "label_projection__v2.1.0-rc2__dataset_info.json",
+      "bytes": 10762
+    },
+    {
+      "path": "label_projection/v2.1.0-rc2/method_info.json",
+      "local": "label_projection__v2.1.0-rc2__method_info.json",
+      "bytes": 30865
+    },
+    {
+      "path": "label_projection/v2.1.0-rc2/metric_info.json",
+      "local": "label_projection__v2.1.0-rc2__metric_info.json",
+      "bytes": 3857
+    },
+    {
+      "path": "label_projection/v2.1.0-rc2/quality_control.json",
+      "local": "label_projection__v2.1.0-rc2__quality_control.json",
+      "bytes": 103050
+    },
+    {
+      "path": "label_projection/v2.1.0-rc2/results.json",
+      "local": "label_projection__v2.1.0-rc2__results.json",
+      "bytes": 133308
+    },
+    {
+      "path": "label_projection/v2.1.0-rc2/task_info.json",
+      "local": "label_projection__v2.1.0-rc2__task_info.json",
+      "bytes": 3016
+    },
+    {
+      "path": "match_modalities/v1.0.0/dataset_info.json",
+      "local": "match_modalities__v1.0.0__dataset_info.json",
+      "bytes": 2579
+    },
+    {
+      "path": "match_modalities/v1.0.0/method_info.json",
+      "local": "match_modalities__v1.0.0__method_info.json",
+      "bytes": 8903
+    },
+    {
+      "path": "match_modalities/v1.0.0/metric_info.json",
+      "local": "match_modalities__v1.0.0__metric_info.json",
+      "bytes": 2997
+    },
+    {
+      "path": "match_modalities/v1.0.0/quality_control.json",
+      "local": "match_modalities__v1.0.0__quality_control.json",
+      "bytes": 24450
+    },
+    {
+      "path": "match_modalities/v1.0.0/results.json",
+      "local": "match_modalities__v1.0.0__results.json",
+      "bytes": 12469
+    },
+    {
+      "path": "match_modalities/v1.0.0/task_info.json",
+      "local": "match_modalities__v1.0.0__task_info.json",
+      "bytes": 1968
+    },
+    {
+      "path": "match_modalities/v1.1.0-rc1/dataset_info.json",
+      "local": "match_modalities__v1.1.0-rc1__dataset_info.json",
+      "bytes": 2102
+    },
+    {
+      "path": "match_modalities/v1.1.0-rc1/method_info.json",
+      "local": "match_modalities__v1.1.0-rc1__method_info.json",
+      "bytes": 6170
+    },
+    {
+      "path": "match_modalities/v1.1.0-rc1/metric_info.json",
+      "local": "match_modalities__v1.1.0-rc1__metric_info.json",
+      "bytes": 1832
+    },
+    {
+      "path": "match_modalities/v1.1.0-rc1/quality_control.json",
+      "local": "match_modalities__v1.1.0-rc1__quality_control.json",
+      "bytes": 31568
+    },
+    {
+      "path": "match_modalities/v1.1.0-rc1/results.json",
+      "local": "match_modalities__v1.1.0-rc1__results.json",
+      "bytes": 20971
+    },
+    {
+      "path": "match_modalities/v1.1.0-rc1/task_info.json",
+      "local": "match_modalities__v1.1.0-rc1__task_info.json",
+      "bytes": 1772
+    },
+    {
+      "path": "perturbation_prediction/v1.0.0/dataset_info.json",
+      "local": "perturbation_prediction__v1.0.0__dataset_info.json",
+      "bytes": 1927
+    },
+    {
+      "path": "perturbation_prediction/v1.0.0/method_info.json",
+      "local": "perturbation_prediction__v1.0.0__method_info.json",
+      "bytes": 16295
+    },
+    {
+      "path": "perturbation_prediction/v1.0.0/metric_info.json",
+      "local": "perturbation_prediction__v1.0.0__metric_info.json",
+      "bytes": 9542
+    },
+    {
+      "path": "perturbation_prediction/v1.0.0/quality_control.json",
+      "local": "perturbation_prediction__v1.0.0__quality_control.json",
+      "bytes": 63720
+    },
+    {
+      "path": "perturbation_prediction/v1.0.0/results.json",
+      "local": "perturbation_prediction__v1.0.0__results.json",
+      "bytes": 8516
+    },
+    {
+      "path": "perturbation_prediction/v1.0.0/task_info.json",
+      "local": "perturbation_prediction__v1.0.0__task_info.json",
+      "bytes": 6297
+    },
+    {
+      "path": "predict_modality/v0.1.0/dataset_info.json",
+      "local": "predict_modality__v0.1.0__dataset_info.json",
+      "bytes": 7421
+    },
+    {
+      "path": "predict_modality/v0.1.0/method_info.json",
+      "local": "predict_modality__v0.1.0__method_info.json",
+      "bytes": 6599
+    },
+    {
+      "path": "predict_modality/v0.1.0/metric_info.json",
+      "local": "predict_modality__v0.1.0__metric_info.json",
+      "bytes": 6504
+    },
+    {
+      "path": "predict_modality/v0.1.0/quality_control.json",
+      "local": "predict_modality__v0.1.0__quality_control.json",
+      "bytes": 72478
+    },
+    {
+      "path": "predict_modality/v0.1.0/results.json",
+      "local": "predict_modality__v0.1.0__results.json",
+      "bytes": 39414
+    },
+    {
+      "path": "predict_modality/v0.1.0/task_info.json",
+      "local": "predict_modality__v0.1.0__task_info.json",
+      "bytes": 3143
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc1/dataset_info.json",
+      "local": "predict_modality__v0.2.0-rc1__dataset_info.json",
+      "bytes": 15965
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc1/method_info.json",
+      "local": "predict_modality__v0.2.0-rc1__method_info.json",
+      "bytes": 16676
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc1/metric_info.json",
+      "local": "predict_modality__v0.2.0-rc1__metric_info.json",
+      "bytes": 6324
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc1/quality_control.json",
+      "local": "predict_modality__v0.2.0-rc1__quality_control.json",
+      "bytes": 128397
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc1/results.json",
+      "local": "predict_modality__v0.2.0-rc1__results.json",
+      "bytes": 130410
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc1/task_info.json",
+      "local": "predict_modality__v0.2.0-rc1__task_info.json",
+      "bytes": 4174
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc2/dataset_info.json",
+      "local": "predict_modality__v0.2.0-rc2__dataset_info.json",
+      "bytes": 15967
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc2/method_info.json",
+      "local": "predict_modality__v0.2.0-rc2__method_info.json",
+      "bytes": 20905
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc2/metric_info.json",
+      "local": "predict_modality__v0.2.0-rc2__metric_info.json",
+      "bytes": 6848
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc2/quality_control.json",
+      "local": "predict_modality__v0.2.0-rc2__quality_control.json",
+      "bytes": 147272
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc2/results.json",
+      "local": "predict_modality__v0.2.0-rc2__results.json",
+      "bytes": 149393
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc2/task_info.json",
+      "local": "predict_modality__v0.2.0-rc2__task_info.json",
+      "bytes": 3890
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc3/dataset_info.json",
+      "local": "predict_modality__v0.2.0-rc3__dataset_info.json",
+      "bytes": 15968
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc3/method_info.json",
+      "local": "predict_modality__v0.2.0-rc3__method_info.json",
+      "bytes": 20775
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc3/metric_info.json",
+      "local": "predict_modality__v0.2.0-rc3__metric_info.json",
+      "bytes": 6768
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc3/quality_control.json",
+      "local": "predict_modality__v0.2.0-rc3__quality_control.json",
+      "bytes": 153757
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc3/results.json",
+      "local": "predict_modality__v0.2.0-rc3__results.json",
+      "bytes": 156678
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc3/task_info.json",
+      "local": "predict_modality__v0.2.0-rc3__task_info.json",
+      "bytes": 3890
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc4/dataset_info.json",
+      "local": "predict_modality__v0.2.0-rc4__dataset_info.json",
+      "bytes": 15969
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc4/method_info.json",
+      "local": "predict_modality__v0.2.0-rc4__method_info.json",
+      "bytes": 21269
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc4/metric_info.json",
+      "local": "predict_modality__v0.2.0-rc4__metric_info.json",
+      "bytes": 6832
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc4/quality_control.json",
+      "local": "predict_modality__v0.2.0-rc4__quality_control.json",
+      "bytes": 153799
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc4/results.json",
+      "local": "predict_modality__v0.2.0-rc4__results.json",
+      "bytes": 157773
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc4/task_info.json",
+      "local": "predict_modality__v0.2.0-rc4__task_info.json",
+      "bytes": 4212
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc5/dataset_info.json",
+      "local": "predict_modality__v0.2.0-rc5__dataset_info.json",
+      "bytes": 15965
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc5/method_info.json",
+      "local": "predict_modality__v0.2.0-rc5__method_info.json",
+      "bytes": 21562
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc5/metric_info.json",
+      "local": "predict_modality__v0.2.0-rc5__metric_info.json",
+      "bytes": 6832
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc5/quality_control.json",
+      "local": "predict_modality__v0.2.0-rc5__quality_control.json",
+      "bytes": 154490
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc5/results.json",
+      "local": "predict_modality__v0.2.0-rc5__results.json",
+      "bytes": 159159
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc5/task_info.json",
+      "local": "predict_modality__v0.2.0-rc5__task_info.json",
+      "bytes": 4212
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc6/dataset_info.json",
+      "local": "predict_modality__v0.2.0-rc6__dataset_info.json",
+      "bytes": 15965
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc6/method_info.json",
+      "local": "predict_modality__v0.2.0-rc6__method_info.json",
+      "bytes": 23380
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc6/metric_info.json",
+      "local": "predict_modality__v0.2.0-rc6__metric_info.json",
+      "bytes": 6832
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc6/quality_control.json",
+      "local": "predict_modality__v0.2.0-rc6__quality_control.json",
+      "bytes": 161470
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc6/results.json",
+      "local": "predict_modality__v0.2.0-rc6__results.json",
+      "bytes": 164632
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc6/task_info.json",
+      "local": "predict_modality__v0.2.0-rc6__task_info.json",
+      "bytes": 4212
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc7/dataset_info.json",
+      "local": "predict_modality__v0.2.0-rc7__dataset_info.json",
+      "bytes": 15969
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc7/method_info.json",
+      "local": "predict_modality__v0.2.0-rc7__method_info.json",
+      "bytes": 23440
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc7/metric_info.json",
+      "local": "predict_modality__v0.2.0-rc7__metric_info.json",
+      "bytes": 6832
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc7/quality_control.json",
+      "local": "predict_modality__v0.2.0-rc7__quality_control.json",
+      "bytes": 169368
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc7/results.json",
+      "local": "predict_modality__v0.2.0-rc7__results.json",
+      "bytes": 281787
+    },
+    {
+      "path": "predict_modality/v0.2.0-rc7/task_info.json",
+      "local": "predict_modality__v0.2.0-rc7__task_info.json",
+      "bytes": 4212
+    },
+    {
+      "path": "predict_modality/v0.2.0/dataset_info.json",
+      "local": "predict_modality__v0.2.0__dataset_info.json",
+      "bytes": 15967
+    },
+    {
+      "path": "predict_modality/v0.2.0/method_info.json",
+      "local": "predict_modality__v0.2.0__method_info.json",
+      "bytes": 24004
+    },
+    {
+      "path": "predict_modality/v0.2.0/metric_info.json",
+      "local": "predict_modality__v0.2.0__metric_info.json",
+      "bytes": 6768
+    },
+    {
+      "path": "predict_modality/v0.2.0/quality_control.json",
+      "local": "predict_modality__v0.2.0__quality_control.json",
+      "bytes": 168560
+    },
+    {
+      "path": "predict_modality/v0.2.0/results.json",
+      "local": "predict_modality__v0.2.0__results.json",
+      "bytes": 284087
+    },
+    {
+      "path": "predict_modality/v0.2.0/task_info.json",
+      "local": "predict_modality__v0.2.0__task_info.json",
+      "bytes": 4209
+    },
+    {
+      "path": "spatial_decomposition/v1.0.0/dataset_info.json",
+      "local": "spatial_decomposition__v1.0.0__dataset_info.json",
+      "bytes": 5045
+    },
+    {
+      "path": "spatial_decomposition/v1.0.0/method_info.json",
+      "local": "spatial_decomposition__v1.0.0__method_info.json",
+      "bytes": 20110
+    },
+    {
+      "path": "spatial_decomposition/v1.0.0/metric_info.json",
+      "local": "spatial_decomposition__v1.0.0__metric_info.json",
+      "bytes": 1536
+    },
+    {
+      "path": "spatial_decomposition/v1.0.0/quality_control.json",
+      "local": "spatial_decomposition__v1.0.0__quality_control.json",
+      "bytes": 29168
+    },
+    {
+      "path": "spatial_decomposition/v1.0.0/results.json",
+      "local": "spatial_decomposition__v1.0.0__results.json",
+      "bytes": 58280
+    },
+    {
+      "path": "spatial_decomposition/v1.0.0/task_info.json",
+      "local": "spatial_decomposition__v1.0.0__task_info.json",
+      "bytes": 3276
+    },
+    {
+      "path": "spatial_decomposition/v1.1.0-rc1/dataset_info.json",
+      "local": "spatial_decomposition__v1.1.0-rc1__dataset_info.json",
+      "bytes": 13484
+    },
+    {
+      "path": "spatial_decomposition/v1.1.0-rc1/method_info.json",
+      "local": "spatial_decomposition__v1.1.0-rc1__method_info.json",
+      "bytes": 14095
+    },
+    {
+      "path": "spatial_decomposition/v1.1.0-rc1/metric_info.json",
+      "local": "spatial_decomposition__v1.1.0-rc1__metric_info.json",
+      "bytes": 1280
+    },
+    {
+      "path": "spatial_decomposition/v1.1.0-rc1/quality_control.json",
+      "local": "spatial_decomposition__v1.1.0-rc1__quality_control.json",
+      "bytes": 41345
+    },
+    {
+      "path": "spatial_decomposition/v1.1.0-rc1/results.json",
+      "local": "spatial_decomposition__v1.1.0-rc1__results.json",
+      "bytes": 85460
+    },
+    {
+      "path": "spatial_decomposition/v1.1.0-rc1/task_info.json",
+      "local": "spatial_decomposition__v1.1.0-rc1__task_info.json",
+      "bytes": 2518
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc1/dataset_info.json",
+      "local": "spatial_simulators__v0.0.1-rc1__dataset_info.json",
+      "bytes": 7079
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc1/method_info.json",
+      "local": "spatial_simulators__v0.0.1-rc1__method_info.json",
+      "bytes": 9476
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc1/metric_info.json",
+      "local": "spatial_simulators__v0.0.1-rc1__metric_info.json",
+      "bytes": 26900
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc1/quality_control.json",
+      "local": "spatial_simulators__v0.0.1-rc1__quality_control.json",
+      "bytes": 324877
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc1/results.json",
+      "local": "spatial_simulators__v0.0.1-rc1__results.json",
+      "bytes": 327165
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc1/task_info.json",
+      "local": "spatial_simulators__v0.0.1-rc1__task_info.json",
+      "bytes": 2491
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc2/dataset_info.json",
+      "local": "spatial_simulators__v0.0.1-rc2__dataset_info.json",
+      "bytes": 7079
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc2/method_info.json",
+      "local": "spatial_simulators__v0.0.1-rc2__method_info.json",
+      "bytes": 11849
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc2/metric_info.json",
+      "local": "spatial_simulators__v0.0.1-rc2__metric_info.json",
+      "bytes": 44233
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc2/quality_control.json",
+      "local": "spatial_simulators__v0.0.1-rc2__quality_control.json",
+      "bytes": 274218
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc2/results.json",
+      "local": "spatial_simulators__v0.0.1-rc2__results.json",
+      "bytes": 413086
+    },
+    {
+      "path": "spatial_simulators/v0.0.1-rc2/task_info.json",
+      "local": "spatial_simulators__v0.0.1-rc2__task_info.json",
+      "bytes": 2453
+    },
+    {
+      "path": "spatial_simulators/v0.1.0/dataset_info.json",
+      "local": "spatial_simulators__v0.1.0__dataset_info.json",
+      "bytes": 7079
+    },
+    {
+      "path": "spatial_simulators/v0.1.0/method_info.json",
+      "local": "spatial_simulators__v0.1.0__method_info.json",
+      "bytes": 11739
+    },
+    {
+      "path": "spatial_simulators/v0.1.0/metric_info.json",
+      "local": "spatial_simulators__v0.1.0__metric_info.json",
+      "bytes": 36553
+    },
+    {
+      "path": "spatial_simulators/v0.1.0/quality_control.json",
+      "local": "spatial_simulators__v0.1.0__quality_control.json",
+      "bytes": 185948
+    },
+    {
+      "path": "spatial_simulators/v0.1.0/results.json",
+      "local": "spatial_simulators__v0.1.0__results.json",
+      "bytes": 317443
+    },
+    {
+      "path": "spatial_simulators/v0.1.0/task_info.json",
+      "local": "spatial_simulators__v0.1.0__task_info.json",
+      "bytes": 2488
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc1/dataset_info.json",
+      "local": "spatial_simulators__v0.2.0-rc1__dataset_info.json",
+      "bytes": 7079
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc1/method_info.json",
+      "local": "spatial_simulators__v0.2.0-rc1__method_info.json",
+      "bytes": 11836
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc1/metric_info.json",
+      "local": "spatial_simulators__v0.2.0-rc1__metric_info.json",
+      "bytes": 36948
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc1/quality_control.json",
+      "local": "spatial_simulators__v0.2.0-rc1__quality_control.json",
+      "bytes": 174719
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc1/results.json",
+      "local": "spatial_simulators__v0.2.0-rc1__results.json",
+      "bytes": 307174
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc1/task_info.json",
+      "local": "spatial_simulators__v0.2.0-rc1__task_info.json",
+      "bytes": 2353
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc2/dataset_info.json",
+      "local": "spatial_simulators__v0.2.0-rc2__dataset_info.json",
+      "bytes": 7079
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc2/method_info.json",
+      "local": "spatial_simulators__v0.2.0-rc2__method_info.json",
+      "bytes": 11836
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc2/metric_info.json",
+      "local": "spatial_simulators__v0.2.0-rc2__metric_info.json",
+      "bytes": 38851
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc2/quality_control.json",
+      "local": "spatial_simulators__v0.2.0-rc2__quality_control.json",
+      "bytes": 523032
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc2/results.json",
+      "local": "spatial_simulators__v0.2.0-rc2__results.json",
+      "bytes": 472395
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc2/task_info.json",
+      "local": "spatial_simulators__v0.2.0-rc2__task_info.json",
+      "bytes": 2391
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc3/dataset_info.json",
+      "local": "spatial_simulators__v0.2.0-rc3__dataset_info.json",
+      "bytes": 7079
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc3/method_info.json",
+      "local": "spatial_simulators__v0.2.0-rc3__method_info.json",
+      "bytes": 11836
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc3/metric_info.json",
+      "local": "spatial_simulators__v0.2.0-rc3__metric_info.json",
+      "bytes": 22608
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc3/quality_control.json",
+      "local": "spatial_simulators__v0.2.0-rc3__quality_control.json",
+      "bytes": 318196
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc3/results.json",
+      "local": "spatial_simulators__v0.2.0-rc3__results.json",
+      "bytes": 337364
+    },
+    {
+      "path": "spatial_simulators/v0.2.0-rc3/task_info.json",
+      "local": "spatial_simulators__v0.2.0-rc3__task_info.json",
+      "bytes": 2391
+    },
+    {
+      "path": "spatial_simulators/v0.2.0/dataset_info.json",
+      "local": "spatial_simulators__v0.2.0__dataset_info.json",
+      "bytes": 7079
+    },
+    {
+      "path": "spatial_simulators/v0.2.0/method_info.json",
+      "local": "spatial_simulators__v0.2.0__method_info.json",
+      "bytes": 11726
+    },
+    {
+      "path": "spatial_simulators/v0.2.0/metric_info.json",
+      "local": "spatial_simulators__v0.2.0__metric_info.json",
+      "bytes": 22378
+    },
+    {
+      "path": "spatial_simulators/v0.2.0/quality_control.json",
+      "local": "spatial_simulators__v0.2.0__quality_control.json",
+      "bytes": 319184
+    },
+    {
+      "path": "spatial_simulators/v0.2.0/results.json",
+      "local": "spatial_simulators__v0.2.0__results.json",
+      "bytes": 337381
+    },
+    {
+      "path": "spatial_simulators/v0.2.0/task_info.json",
+      "local": "spatial_simulators__v0.2.0__task_info.json",
+      "bytes": 2388
+    },
+    {
+      "path": "spatially_variable_genes/v1.0.0/dataset_info.json",
+      "local": "spatially_variable_genes__v1.0.0__dataset_info.json",
+      "bytes": 46569
+    },
+    {
+      "path": "spatially_variable_genes/v1.0.0/method_info.json",
+      "local": "spatially_variable_genes__v1.0.0__method_info.json",
+      "bytes": 23403
+    },
+    {
+      "path": "spatially_variable_genes/v1.0.0/metric_info.json",
+      "local": "spatially_variable_genes__v1.0.0__metric_info.json",
+      "bytes": 1031
+    },
+    {
+      "path": "spatially_variable_genes/v1.0.0/quality_control.json",
+      "local": "spatially_variable_genes__v1.0.0__quality_control.json",
+      "bytes": 47680
+    },
+    {
+      "path": "spatially_variable_genes/v1.0.0/results.json",
+      "local": "spatially_variable_genes__v1.0.0__results.json",
+      "bytes": 438151
+    },
+    {
+      "path": "spatially_variable_genes/v1.0.0/task_info.json",
+      "local": "spatially_variable_genes__v1.0.0__task_info.json",
+      "bytes": 3786
+    }
+  ]
+}
